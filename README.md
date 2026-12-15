@@ -16,4 +16,6 @@ Econometrics project, University of Neuchâtel, December 2026.
 
 **Limit:** cross-sectional data, so these results are associations, not causal effects.
 
+**Slides:** the presentation is in [slides.pdf](slides.pdf).
+
 Source: Enterprise Surveys (http://www.enterprisesurveys.org), The World Bank.
